@@ -1,0 +1,16 @@
+{"question": "How do I roll back a Kubernetes deployment?", "expected_source": "runbooks/deployment-rollback.md", "must_contain": ["rollout undo"]}
+{"question": "Why does Argo CD redeploy the broken version after I roll back?", "expected_source": "runbooks/deployment-rollback.md", "must_contain": ["auto-sync"]}
+{"question": "When should we roll back a release?", "expected_source": "runbooks/deployment-rollback.md", "must_contain": ["2%"]}
+{"question": "A node has high CPU, what should I check first?", "expected_source": "runbooks/high-cpu-alert.md", "must_contain": ["kubectl top"]}
+{"question": "When do I escalate a high CPU alert?", "expected_source": "runbooks/high-cpu-alert.md", "must_contain": ["95%"]}
+{"question": "Terraform says error acquiring the state lock", "expected_source": "runbooks/terraform-state-lock.md", "must_contain": ["force-unlock"]}
+{"question": "How do I rotate a database password?", "expected_source": "runbooks/rotate-secrets.md", "must_contain": ["Secrets Manager"]}
+{"question": "What should I do if a secret leaked?", "expected_source": "runbooks/rotate-secrets.md", "must_contain": ["CloudTrail"]}
+{"question": "The app logs too many connections to the database", "expected_source": "runbooks/database-connections.md", "must_contain": ["pg_stat_activity"]}
+{"question": "How do I get kubectl access to the EKS cluster?", "expected_source": "faq/access-and-onboarding.md", "must_contain": ["update-kubeconfig"]}
+{"question": "How long does a new environment take to create?", "expected_source": "faq/access-and-onboarding.md", "must_contain": ["20 minutes"]}
+{"question": "My pipeline failed at the Trivy security scan", "expected_source": "faq/ci-cd-pipeline.md", "must_contain": ["base image"]}
+{"question": "How long are container images kept in ECR?", "expected_source": "faq/ci-cd-pipeline.md", "must_contain": ["90 days"]}
+{"question": "How does a production deployment work?", "expected_source": "faq/ci-cd-pipeline.md", "must_contain": ["canary"]}
+{"question": "What is the office wifi password?", "expected_source": null, "must_contain": []}
+{"question": "Who won the football match yesterday?", "expected_source": null, "must_contain": []}

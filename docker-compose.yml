@@ -1,0 +1,25 @@
+# Local stack: the API plus an Ollama model server, so everything runs offline.
+#   docker compose up -d
+#   docker compose exec ollama ollama pull llama3.2
+#   open http://localhost:8000/docs
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      KA_LLM_PROVIDER: ${KA_LLM_PROVIDER:-ollama}
+      KA_OLLAMA_URL: http://ollama:11434
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    depends_on:
+      - ollama
+
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+
+volumes:
+  ollama:
