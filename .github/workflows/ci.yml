@@ -48,7 +48,7 @@ jobs:
           curl -sf -X POST localhost:8000/ask -H 'content-type: application/json' \
             -d '{"question":"How do I roll back a Kubernetes deployment?"}' | grep -q '"grounded":true'
       - name: Scan for vulnerabilities
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: knowledge-assistant:${{ github.sha }}
           severity: CRITICAL,HIGH
